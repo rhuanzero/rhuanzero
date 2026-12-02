@@ -4,7 +4,6 @@
 
 ### Estatísticas
 ![Stats Alternativo](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rhuanzero&theme=tokyonight)
-![Linguagens](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=rhuanzero&layout=compact&hide_border=true&theme=dracula)
 
 ### Linguagens de Marcação e Estilo
 ![Markdown](https://img.shields.io/badge/Markdown-000?style=for-the-badge&logo=markdown)
