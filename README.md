@@ -1,7 +1,6 @@
 ### Olá! Eu sou o Rhuan! 👋
-- Graduando em **Sistemas de Informação na UNIRIO** (CRA 8,8), estagiário em **Análise e Engenharia de Dados no TCE-RJ** e pesquisador voluntário em **Learning Analytics / Django**.
+- Graduando em **Sistemas de Informação na UNIRIO**, estagiário em **Análise e Engenharia de Dados no TCE-RJ** e pesquisador voluntário em **Learning Analytics / Django**.
 - Experiência prática na construção de pipelines de **ETL**, modelagem de risco, dashboards em **Power BI**, agentes de **IA Generativa (RAG)** e desenvolvimento **Back-end** com foco em algoritmos e qualidade de software.
-- Apaixonado por compartilhar conhecimento através de monitoria acadêmica, mentoria técnica e ensino de tecnologia na comunidade.
 
 ### Estatísticas
 ![Stats Alternativo](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rhuanzero&theme=tokyonight)
